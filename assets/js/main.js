@@ -123,7 +123,6 @@
   function hideLightbox() {
     lightbox.hidden = true;
     document.body.style.overflow = '';
-    lbImg.src = '';
     if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
   }
 
